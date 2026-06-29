@@ -1,0 +1,6 @@
+{
+  "name": "HR Screening Studio",
+  "description": "منصة ذكية بالذكاء الاصطناعي لمراجعة وتصفية السير الذاتية، ومطابقتها مع متطلبات الوظائف، وحساب درجة التوافق وتوفير حلول فورية لتحسين السير الذاتية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

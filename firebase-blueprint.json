@@ -1,0 +1,43 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Information about a registered user and their scan limits",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Unique user ID from Firebase Auth"
+        },
+        "email": {
+          "type": "string",
+          "description": "User email address"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp when the user account was created"
+        },
+        "isPremium": {
+          "type": "boolean",
+          "description": "Whether the user has paid $20 to unlock unlimited scans"
+        },
+        "dailyScansCount": {
+          "type": "integer",
+          "description": "The number of resume screenings done today"
+        },
+        "lastScanDate": {
+          "type": "string",
+          "description": "The date of the last scan in YYYY-MM-DD format, used to reset the daily count"
+        }
+      },
+      "required": ["uid", "email", "createdAt", "isPremium", "dailyScansCount", "lastScanDate"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Stores user profiles, premium status, and daily usage limits"
+    }
+  }
+}
